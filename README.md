@@ -8,6 +8,7 @@ A controller-first, full-screen Linux interface inspired by modern tvOS, built a
 
 **Stratara is currently under active development.**
 
+</div>
 
 ---
 
