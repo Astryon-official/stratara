@@ -190,7 +190,7 @@ The current architectural direction is:
 └─────────────────────────────┘
 ```
 
-### Xodus
+### 🎮 Xodus
 
 **Xodus** is being developed as part of the Stratara ecosystem and will provide the underlying operating-system experience beneath the Stratara shell.
 
@@ -229,40 +229,6 @@ The Linux version is being substantially reworked into a native Linux shell rath
 * systemd
 
 The exact architecture is still evolving.
-
----
-
-## 🚀 Development status
-
-### Current
-
-* [ ] Xodus foundation
-* [ ] Linux-native shell
-* [ ] Basic full-screen home
-* [ ] D-pad/controller navigation
-* [ ] Linux application discovery
-* [ ] Linux application launching
-* [ ] Wallpaper system
-* [ ] Basic system integration
-
-### Planned
-
-* [ ] App library
-* [ ] Favorites
-* [ ] Control Centre
-* [ ] Settings
-* [ ] Notifications
-* [ ] Media controls
-* [ ] Bluetooth controls
-* [ ] Wi-Fi controls
-* [ ] Power menu
-* [ ] Frame Art
-* [ ] Liquid Glass effects
-* [ ] Gaming integration
-* [ ] Desktop Mode
-* [ ] Xodus integration
-* [ ] Stratara installer
-* [ ] Stratara OS image
 
 ---
 
